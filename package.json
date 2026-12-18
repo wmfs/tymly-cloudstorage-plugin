@@ -33,7 +33,7 @@
     "nyc": "18.0.0",
     "semantic-release": "26.0.2",
     "standard": "17.1.2",
-    "@wmfs/tymly": "1.334.0"
+    "@wmfs/tymly": "1.337.0"
   },
   "scripts": {
     "lint": "standard",
